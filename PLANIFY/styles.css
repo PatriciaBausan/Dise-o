@@ -1,0 +1,496 @@
+
+/* =========================================
+   PLANIFY - ESTILOS GENERALES
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+
+/* VARIABLES */
+:root {
+    --ink: #222222;
+    --muted: #666666;
+    --purple: #7c5cfc;
+    --purple-dark: #6849d8;
+    --soft: #f4f5f7;
+}
+
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: var(--ink);
+    background-color: #f8f7f5;
+}
+
+
+/* =========================================
+   CONTENEDOR PRINCIPAL Y FONDO
+========================================= */
+
+.home-page {
+    position: relative;
+    width: 95%;
+    max-width: 1440px;
+    min-height: 100vh;
+    margin: 0 auto;
+
+    background-image: url("Imagenes/fondopagina.png");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.site-nav {
+    position: relative;
+    z-index: 5;
+    min-height: 53px;
+
+    border-bottom: 2px solid #111111;
+
+    background: rgba(244, 245, 247, 0.45);
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.2);
+
+    backdrop-filter: blur(8px);
+
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+}
+
+
+/* LOGOTIPO */
+
+.brand,
+.brand:hover,
+.brand:focus,
+.brand:active {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    color: #000000 !important;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+
+    text-decoration: none;
+}
+
+.brand-mark {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+
+/* ENLACES DEL NAVBAR */
+
+.site-nav-links {
+    align-items: center;
+    gap: 28px;
+}
+
+.site-nav-links .nav-link,
+.site-nav-links .nav-link:hover,
+.site-nav-links .nav-link:focus,
+.site-nav-links .nav-link:active,
+.site-nav-links .nav-link.active {
+    color: #000000 !important;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+
+    text-decoration: none;
+}
+
+
+/* BOTÓN MENÚ MÓVIL */
+
+.navbar-toggler {
+    border: 1px solid #222222;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+/* =========================================
+   PORTADA PRINCIPAL
+========================================= */
+
+.home-hero {
+    position: relative;
+    min-height: 322px;
+    padding-top: 52px;
+}
+
+.hero-content {
+    padding: 0 38px;
+}
+
+
+/* TÍTULO PRINCIPAL */
+
+.home-hero h1 {
+    margin: 0;
+
+    color: var(--ink);
+
+    font-size: clamp(30px, 3.2vw, 48px);
+    font-weight: 800;
+
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+
+/* DESCRIPCIÓN */
+
+.hero-description {
+    max-width: 550px;
+    margin-top: 36px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    line-height: 1.5;
+    letter-spacing: 0.28em;
+}
+
+
+/* BOTÓN EXPLORAR */
+
+.hero-button {
+    margin-top: 13px;
+    padding: 9px 13px;
+
+    border: none;
+    border-radius: 9px;
+
+    background-color: var(--purple);
+    color: #ffffff;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    transition: 0.2s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--purple-dark);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   SECCIÓN DE CATEGORÍAS
+========================================= */
+
+.home-discover {
+    position: relative;
+    min-height: 300px;
+
+    padding: 0 25px 65px;
+
+    background-color: var(--soft);
+}
+
+
+/* =========================================
+   DISTRIBUCIÓN DE LAS TARJETAS
+========================================= */
+
+.home-event-grid {
+    position: relative;
+    z-index: 2;
+
+    margin-top: -36px;
+
+    justify-content: center;
+    column-gap: 20px;
+}
+
+/* TARJETAS MÁS ANCHAS */
+
+.home-event-grid > div {
+    flex: 0 0 29%;
+    max-width: 29%;
+}
+
+
+/* =========================================
+   TARJETAS DE ACTIVIDADES
+========================================= */
+
+.event-card {
+    width: 100%;
+    min-height: 330px;
+
+    overflow: hidden;
+
+    border: 1px solid #222222;
+    border-radius: 11px;
+
+    background-color: #ffffff;
+
+    box-shadow: 0 4px 3px rgba(0, 0, 0, 0.2);
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* HOVER LILA */
+
+.event-card:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--purple);
+
+    box-shadow:
+        0 5px 3px rgba(124, 92, 252, 0.45),
+        0 0 12px rgba(124, 92, 252, 0.2);
+}
+
+
+/* =========================================
+   IMÁGENES DE LAS TARJETAS
+========================================= */
+
+.card-image {
+    width: 100%;
+    height: 210px;
+
+    overflow: hidden;
+}
+
+.card-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.3s ease;
+}
+
+
+/* ZOOM DE IMAGEN AL HACER HOVER */
+
+.event-card:hover .card-image img {
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   CONTENIDO DE LAS TARJETAS
+========================================= */
+
+.event-card .card-body {
+    min-height: 120px;
+    padding: 16px;
+}
+
+
+/* TÍTULOS */
+
+.event-card .card-title {
+    margin-bottom: 8px;
+
+    color: var(--ink);
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 0.28em;
+}
+
+
+/* DESCRIPCIONES */
+
+.event-card .card-text {
+    margin-bottom: 7px;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 0.18em;
+}
+
+
+/* ENLACES VER MÁS */
+
+.card-more-link {
+    color: var(--purple);
+
+    font-size: 11px;
+    letter-spacing: 0.1em;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.card-more-link:hover {
+    color: var(--purple-dark);
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 991px) {
+
+    .site-nav-links {
+        align-items: flex-start;
+        gap: 5px;
+        padding: 12px 0;
+    }
+
+    .site-nav-links .nav-link {
+        font-size: 14px;
+    }
+
+    .home-hero {
+        min-height: 340px;
+    }
+
+    .home-event-grid {
+        margin-top: -30px;
+        column-gap: 15px;
+    }
+
+    .home-event-grid > div {
+        flex: 0 0 45%;
+        max-width: 45%;
+    }
+
+    .event-card {
+        min-height: 330px;
+    }
+
+    .card-image {
+        height: 210px;
+    }
+
+    .event-card .card-title {
+        font-size: 12px;
+    }
+}
+
+
+/* =========================================
+   MÓVILES
+========================================= */
+
+@media (max-width: 576px) {
+
+    .home-page {
+        width: 100%;
+        background-size: 100% auto;
+    }
+
+    /* NAVBAR */
+
+    .site-nav {
+        padding: 5px 0;
+    }
+
+    .brand {
+        font-size: 16px;
+    }
+
+
+    /* PORTADA */
+
+    .home-hero {
+        min-height: 350px;
+        padding-top: 55px;
+    }
+
+    .hero-content {
+        padding: 0 22px;
+    }
+
+    .home-hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-description {
+        margin-top: 28px;
+        font-size: 13px;
+        letter-spacing: 0.15em;
+    }
+
+
+    /* CATEGORÍAS */
+
+    .home-discover {
+        padding: 0 22px 40px;
+    }
+
+    .home-event-grid {
+        margin-top: -25px;
+        row-gap: 22px;
+    }
+
+    .home-event-grid > div {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+
+    /* TARJETAS */
+
+    .event-card {
+        min-height: 330px;
+    }
+
+    .card-image {
+        height: 210px;
+    }
+
+    .event-card .card-body {
+        min-height: 120px;
+        padding: 16px;
+    }
+
+    .event-card .card-title {
+        font-size: 15px;
+    }
+
+    .event-card .card-text {
+        font-size: 12px;
+    }
+
+    .card-more-link {
+        font-size: 12px;
+    }
+}

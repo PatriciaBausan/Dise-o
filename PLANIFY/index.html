@@ -1,86 +1,296 @@
+
 <!doctype html>
 <html lang="es">
-  <head>
+
+<head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Descubre PLANIFY, tu punto de partida para encontrar planes en Barcelona.">
+
+    <meta name="description"
+        content="Descubre PLANIFY, tu punto de partida para encontrar planes en Barcelona.">
+
     <title>PLANIFY — Inicio</title>
+
+    <!-- FUENTE INTER -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- BOOTSTRAP 5 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- CSS PERSONALIZADO -->
     <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <main class="page home-page">
-      <nav class="site-nav" aria-label="Navegación principal">
-        <a class="brand" href="index.html" aria-label="PLANIFY, inicio">
-          <span class="brand-mark" aria-hidden="true">✦</span>
-          <span>PLANIFY</span>
-        </a>
-        <div class="site-nav-links">
-          <a class="site-nav-link" href="index.html" aria-current="page">Inicio</a>
-          <a class="site-nav-link" href="actividades.html">Actividades</a>
-          <a class="site-nav-link" href="sobre-nosotros.html">Sobre nosotros</a>
-        </div>
-      </nav>
 
-      <header class="home-hero" id="inicio">
-        <div class="hero-copy">
-          <p class="eyebrow">Barcelona está llena de planes</p>
-          <h1>Encuentra tu próximo plan</h1>
-          <p class="hero-description">Experiencias para compartir, lugares por descubrir y nuevas historias que vivir en la ciudad.</p>
-        </div>
-      </header>
+</head>
 
-      <section class="home-discover" aria-labelledby="discover-title">
-        <p class="eyebrow">Encuentra tu actividad perfecta</p>
-        <h2 id="discover-title">Explora nuestros planes</h2>
-        <p>Descubre actividades para disfrutar Barcelona.</p>
-        <div class="event-grid home-event-grid">
-          <article class="event-card" data-category="excursions">
-            <div class="card-image">
-              <img src="Imagnes/excursiones.png" alt="Excursionistas descubriendo una ruta de montaña">
-              <span class="rating">★ 4.2</span>
-            </div>
-            <div class="card-content">
-              <h2>Excursiones</h2>
-              <p class="location"><span aria-hidden="true">⌖</span> Port Vell · La Barceloneta</p>
-              <p class="description">Ruta guiada al Mirador del Águila. Nivel medio (8 km)</p>
-              <p class="event-date"><span aria-hidden="true">▦</span> Sábado, 12 oct · 09:00 h</p>
-              <p class="availability"><span class="status-dot"></span> Estado: disponible</p>
-              <a class="card-more-link" href="actividades.html">+ Ver más</a>
-            </div>
-          </article>
+<body>
 
-          <article class="event-card" data-category="music">
-            <div class="card-image">
-              <img src="Imagnes/musica.png" alt="Concierto de rock en una sala llena de público">
-              <span class="rating">★ 3.0</span>
-            </div>
-            <div class="card-content">
-              <h2>Música</h2>
-              <p class="location"><span aria-hidden="true">⌖</span> Sala Apolo · Barcelona</p>
-              <p class="description">Festival de Rock Indie local. Entradas de día</p>
-              <p class="event-date"><span aria-hidden="true">▦</span> Viernes, 18 oct · 21:30 h</p>
-              <p class="availability limited"><span class="status-dot"></span> Últimas plazas</p>
-              <a class="card-more-link" href="actividades.html">+ Ver más</a>
-            </div>
-          </article>
+    <main class="container-fluid p-0 home-page">
 
-          <article class="event-card" data-category="sports">
-            <div class="card-image">
-              <img src="Imagnes/deportes.png" alt="Jornada deportiva con varias disciplinas">
-              <span class="rating">★ 5.0</span>
+        <!-- ================================= -->
+        <!-- NAVEGACIÓN PRINCIPAL -->
+        <!-- ================================= -->
+
+        <nav class="navbar navbar-expand-lg site-nav">
+
+            <div class="container-fluid px-4 px-md-5">
+
+                <!-- LOGOTIPO -->
+                <a class="navbar-brand brand" href="index.html"
+                    aria-label="PLANIFY, inicio">
+
+                    <span class="brand-mark" aria-hidden="true">✦</span>
+
+                    <span>PLANIFY</span>
+
+                </a>
+
+
+                <!-- BOTÓN MENÚ MÓVIL -->
+                <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Abrir menú">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+
+                <!-- ENLACES DE NAVEGACIÓN -->
+                <div class="collapse navbar-collapse justify-content-end"
+                    id="mainNavbar">
+
+                    <ul class="navbar-nav site-nav-links">
+
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                                href="index.html"
+                                aria-current="page">
+                                INICIO
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                                href="actividades.html">
+                                ACTIVIDADES
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                                href="sobre-nosotros.html">
+                                SOBRE NOSOTROS
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
             </div>
-            <div class="card-content">
-              <h2>Deportes</h2>
-              <p class="location"><span aria-hidden="true">⌖</span> Sala Apolo · Barcelona</p>
-              <p class="description">Torneo amateur de vóley playa. Equipos de 4</p>
-              <p class="event-date"><span aria-hidden="true">▦</span> Domingo, 20 oct · 10:00 h</p>
-              <p class="availability"><span class="status-dot"></span> Estado: disponible</p>
-              <a class="card-more-link" href="actividades.html">+ Ver más</a>
+
+        </nav>
+
+
+        <!-- ================================= -->
+        <!-- PORTADA PRINCIPAL -->
+        <!-- ================================= -->
+
+        <header class="home-hero" id="inicio">
+
+            <div class="container-fluid hero-content">
+
+                <div class="row">
+
+                    <div class="col-lg-7 col-md-9">
+
+                        <h1>
+                            Encuentra tu próximo plan
+                        </h1>
+
+                        <p class="hero-description">
+                            Descubre actividades, experiencias
+                            y planes según tus intereses.
+                        </p>
+
+                        <a href="actividades.html"
+                            class="btn btn-primary hero-button">
+                            Explorar actividades
+                        </a>
+
+                    </div>
+
+                </div>
+
             </div>
-          </article>
-        </div>
-        <a class="primary-link" href="actividades.html">Ver todas las actividades <span aria-hidden="true">→</span></a>
-      </section>
+
+        </header>
+
+
+        <!-- ================================= -->
+        <!-- SECCIÓN DE CATEGORÍAS -->
+        <!-- ================================= -->
+
+        <section class="home-discover"
+            aria-label="Categorías de actividades">
+
+            <div class="container">
+
+                <div class="row g-4 justify-content-center home-event-grid event-grid">
+
+
+                    <!-- ================================= -->
+                    <!-- TARJETA EXCURSIONES -->
+                    <!-- ================================= -->
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <article class="card event-card h-100"
+                            data-category="excursions">
+
+                            <div class="card-image">
+
+                                <img
+                                    src="Imagenes/excursiones.png"
+                                    class="card-img-top"
+                                    alt="Personas descubriendo una ruta de montaña">
+
+                            </div>
+
+                            <div class="card-body">
+
+                                <h2 class="card-title">
+                                    EXCURSIONES
+                                </h2>
+
+                                <p class="card-text">
+                                    Descubre nuevas rutas y lugares
+                                </p>
+
+                                <a href="actividades.html"
+                                    class="card-more-link">
+                                    → Ver más
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- ================================= -->
+                    <!-- TARJETA MÚSICA -->
+                    <!-- ================================= -->
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <article class="card event-card h-100"
+                            data-category="music">
+
+                            <div class="card-image">
+
+                                <img
+                                    src="Imagenes/musica.png"
+                                    class="card-img-top"
+                                    alt="Concierto de música en directo">
+
+                            </div>
+
+                            <div class="card-body">
+
+                                <h2 class="card-title">
+                                    MÚSICA
+                                </h2>
+
+                                <p class="card-text">
+                                    Encuentra conciertos y eventos
+                                </p>
+
+                                <a href="actividades.html"
+                                    class="card-more-link">
+                                    → Ver más
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- ================================= -->
+                    <!-- TARJETA DEPORTES -->
+                    <!-- ================================= -->
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <article class="card event-card h-100"
+                            data-category="sports">
+
+                            <div class="card-image">
+
+                                <img
+                                    src="Imagenes/deportes.png"
+                                    class="card-img-top"
+                                    alt="Personas practicando diferentes deportes">
+
+                            </div>
+
+                            <div class="card-body">
+
+                                <h2 class="card-title">
+                                    DEPORTES
+                                </h2>
+
+                                <p class="card-text">
+                                    Descubre nuevas actividades deportivas
+                                </p>
+
+                                <a href="actividades.html"
+                                    class="card-more-link">
+                                    → Ver más
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
     </main>
-  </body>
+
+
+    <!-- ================================= -->
+    <!-- JAVASCRIPT BOOTSTRAP -->
+    <!-- ================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- ================================= -->
+    <!-- JAVASCRIPT PROPIO -->
+    <!-- ================================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
 </html>
