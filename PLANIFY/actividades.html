@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Busca y filtra actividades y planes para disfrutar Barcelona.">
+    <title>PLANIFY — Actividades</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page activities-page">
+      <input class="filter-input" type="radio" name="category" id="filter-all" checked>
+      <input class="filter-input" type="radio" name="category" id="filter-excursions">
+      <input class="filter-input" type="radio" name="category" id="filter-music">
+      <input class="filter-input" type="radio" name="category" id="filter-sports">
+      <input class="filter-input" type="radio" name="category" id="filter-food">
+      <input class="filter-input" type="radio" name="category" id="filter-culture">
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a class="brand" href="index.html" aria-label="PLANIFY, inicio">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>PLANIFY</span>
+        </a>
+        <div class="site-nav-links">
+          <a class="site-nav-link" href="index.html">Inicio</a>
+          <a class="site-nav-link" href="actividades.html" aria-current="page">Actividades</a>
+          <a class="site-nav-link" href="sobre-nosotros.html">Sobre nosotros</a>
+        </div>
+      </nav>
+
+      <section class="activities" aria-labelledby="activities-title">
+        <header class="section-heading">
+          <p class="eyebrow">Encuentra tu actividad perfecta</p>
+          <h1 id="activities-title">Explora todos los planes</h1>
+          <p>Encuentra la actividad perfecta para ti.</p>
+        </header>
+
+        <div class="search-bar">
+          <label class="sr-only" for="plan-search">Buscar por nombre, lugar o fecha</label>
+          <input id="plan-search" type="search" placeholder="Buscar por nombre, lugar o fecha...">
+          <button type="button" aria-label="Buscar">⌕</button>
+        </div>
+
+        <nav class="filters" aria-label="Filtrar planes por categoría">
+          <label class="filter-pill" for="filter-all">Todas</label>
+          <label class="filter-pill" for="filter-excursions"><span aria-hidden="true">♧</span> Excursiones</label>
+          <label class="filter-pill" for="filter-music"><span aria-hidden="true">♫</span> Música</label>
+          <label class="filter-pill" for="filter-sports"><span aria-hidden="true">⚽</span> Deportes</label>
+          <label class="filter-pill" for="filter-food"><span aria-hidden="true">♨</span> Gastronomía</label>
+          <label class="filter-pill" for="filter-culture"><span aria-hidden="true">✿</span> Cultura</label>
+        </nav>
+
+        <div class="event-grid">
+          <article class="event-card" data-category="excursions">
+            <div class="card-image">
+              <img src="Imagnes/excursiones.png" alt="Excursionistas descubriendo una ruta de montaña">
+              <span class="rating">★ 4.2</span>
+            </div>
+            <div class="card-content">
+              <h2>Excursiones</h2>
+              <p class="location"><span aria-hidden="true">⌖</span> Port Vell · La Barceloneta</p>
+              <p class="description">Ruta guiada al Mirador del Águila. Nivel medio (8 km)</p>
+              <p class="event-date"><span aria-hidden="true">▦</span> Sábado, 12 oct · 09:00 h</p>
+              <p class="availability"><span class="status-dot"></span> Estado: disponible</p>
+              <details class="more-info">
+                <summary class="more-link"><span>+ Ver más</span><span class="more-close">− Ver menos</span></summary>
+                <p>Ruta guiada de nivel medio, con un recorrido de 8 km. Sábado, 12 de octubre a las 09:00 h. Punto de encuentro: Port Vell.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="music">
+            <div class="card-image">
+              <img src="Imagnes/musica.png" alt="Concierto de rock en una sala llena de público">
+              <span class="rating">★ 3.0</span>
+            </div>
+            <div class="card-content">
+              <h2>Música</h2>
+              <p class="location"><span aria-hidden="true">⌖</span> Sala Apolo · Barcelona</p>
+              <p class="description">Festival de Rock Indie local. Entradas de día</p>
+              <p class="event-date"><span aria-hidden="true">▦</span> Viernes, 18 oct · 21:30 h</p>
+              <p class="availability limited"><span class="status-dot"></span> Últimas plazas</p>
+              <details class="more-info">
+                <summary class="more-link"><span>+ Ver más</span><span class="more-close">− Ver menos</span></summary>
+                <p>Festival local de rock indie con entrada de día. Viernes, 18 de octubre a las 21:30 h en la Sala Apolo.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="sports">
+            <div class="card-image">
+              <img src="Imagnes/deportes.png" alt="Jornada deportiva con varias disciplinas">
+              <span class="rating">★ 5.0</span>
+            </div>
+            <div class="card-content">
+              <h2>Deportes</h2>
+              <p class="location"><span aria-hidden="true">⌖</span> Sala Apolo · Barcelona</p>
+              <p class="description">Torneo amateur de vóley playa. Equipos de 4</p>
+              <p class="event-date"><span aria-hidden="true">▦</span> Domingo, 20 oct · 10:00 h</p>
+              <p class="availability"><span class="status-dot"></span> Estado: disponible</p>
+              <details class="more-info">
+                <summary class="more-link"><span>+ Ver más</span><span class="more-close">− Ver menos</span></summary>
+                <p>Torneo amateur de vóley playa para equipos de cuatro personas. Domingo, 20 de octubre a las 10:00 h.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="food">
+            <div class="card-image">
+              <img src="Imagnes/gastronomia.webp" alt="Selección de tapas y platos para compartir">
+              <span class="rating">★ 5.0</span>
+            </div>
+            <div class="card-content">
+              <h2>Gastronomía</h2>
+              <p class="location"><span aria-hidden="true">⌖</span> El Born · Barcelona</p>
+              <p class="description">Ruta de tapas y sabores locales por el barrio</p>
+              <p class="event-date"><span aria-hidden="true">▦</span> Sábado, 26 oct · 13:00 h</p>
+              <p class="availability sold-out"><span class="status-dot"></span> Estado: agotado</p>
+              <details class="more-info">
+                <summary class="more-link"><span>+ Ver más</span><span class="more-close">− Ver menos</span></summary>
+                <p>Ruta de tapas y sabores locales por El Born, Barcelona. Sábado, 26 de octubre a las 13:00 h.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="sports">
+            <div class="card-image">
+              <img src="Imagnes/deportes2.webp" alt="Grupo de ciclistas recorriendo una carretera entre árboles">
+              <span class="rating">★ 4.8</span>
+            </div>
+            <div class="card-content">
+              <h2>Deportes</h2>
+              <p class="location"><span aria-hidden="true">⌖</span> Collserola · Barcelona</p>
+              <p class="description">Salida ciclista en grupo por la naturaleza</p>
+              <p class="event-date"><span aria-hidden="true">▦</span> Domingo, 27 oct · 09:30 h</p>
+              <p class="availability"><span class="status-dot"></span> Estado: disponible</p>
+              <details class="more-info">
+                <summary class="more-link"><span>+ Ver más</span><span class="more-close">− Ver menos</span></summary>
+                <p>Salida ciclista en grupo por la naturaleza en Collserola. Domingo, 27 de octubre a las 09:30 h.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="culture">
+            <div class="card-image">
+              <img src="Imagnes/cultura.webp" alt="Visita guiada a una exposición de arte moderno">
+              <span class="rating">★ 4.5</span>
+            </div>
+            <div class="card-content">
+              <h2>Cultura</h2>
+              <p class="location"><span aria-hidden="true">⌖</span> Sala Apolo · Barcelona</p>
+              <p class="description">Visita guiada a la nueva galería de arte moderno</p>
+              <p class="event-date"><span aria-hidden="true">▦</span> Miércoles, 30 oct · 17:00 h</p>
+              <p class="availability"><span class="status-dot"></span> Estado: disponible</p>
+              <details class="more-info">
+                <summary class="more-link"><span>+ Ver más</span><span class="more-close">− Ver menos</span></summary>
+                <p>Visita guiada a una nueva galería de arte moderno. Miércoles, 30 de octubre a las 17:00 h.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>PLANIFY</span></a>
+        <p>Encuentra tu próximo plan en Barcelona.</p>
+        <a href="sobre-nosotros.html">Conócenos</a>
+      </footer>
+    </main>
+  </body>
+</html>

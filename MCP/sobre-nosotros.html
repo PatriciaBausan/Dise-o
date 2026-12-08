@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Conoce la historia, los valores y el equipo detrás de PLANIFY.">
+    <title>PLANIFY — Sobre nosotros</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page about-page">
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a class="brand" href="index.html" aria-label="PLANIFY, inicio">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>PLANIFY</span>
+        </a>
+        <div class="site-nav-links">
+          <a class="site-nav-link" href="index.html">Inicio</a>
+          <a class="site-nav-link" href="actividades.html">Actividades</a>
+          <a class="site-nav-link" href="sobre-nosotros.html" aria-current="page">Sobre nosotros</a>
+        </div>
+      </nav>
+
+      <section class="about" aria-labelledby="about-title">
+        <header class="about-intro">
+          <p class="eyebrow">Conócenos</p>
+          <h1 id="about-title">Nuestra misión es que nunca te quedes<br class="desktop-break"> sin un buen plan</h1>
+          <p>Creemos que la vida está hecha de experiencias. Por eso, hemos creado la plataforma definitiva para conectar a personas inquietas con las mejores actividades culturales, deportivas y gastronómicas.</p>
+        </header>
+
+        <div class="about-content">
+          <div class="about-story">
+            <h2>Nuestra historia</h2>
+            <p>Nacimos en 2026 con una idea muy simple: buscar qué hacer el fin de semana no debería ser aburrido ni complicado. PLANIFY junta lo mejor de la ciudad en una sola pantalla, con filtros inteligentes y reservas en un clic.</p>
+          </div>
+
+          <div class="values-team">
+            <div class="values">
+              <h2>Nuestros valores</h2>
+              <div class="value-grid">
+                <article class="value-card">
+                  <span class="value-icon" aria-hidden="true">🌍</span>
+                  <h3>Exploración local</h3>
+                  <p>Apostamos por los negocios locales, la cultura de barrio y los rincones escondidos.</p>
+                </article>
+                <article class="value-card">
+                  <span class="value-icon" aria-hidden="true">🧑‍🤝‍🧑</span>
+                  <h3>Comunidad</h3>
+                  <p>Queremos que conozcas gente nueva que comparta tus mismas pasiones y hobbies.</p>
+                </article>
+                <article class="value-card">
+                  <span class="value-icon" aria-hidden="true">✨</span>
+                  <h3>Calidad garantizada</h3>
+                  <p>Filtramos cada actividad para asegurarnos de que la experiencia sea de 10.</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="team">
+              <img src="Imagnes/sobrenosotros.webp" alt="El equipo de PLANIFY trabajando en una oficina">
+              <h2>Nuestro equipo</h2>
+              <p>Danos tu opinión sobre las actividades</p>
+              <form class="feedback-form" action="sobre-nosotros.html" method="get">
+                <label for="feedback">Observaciones</label>
+                <textarea id="feedback" name="observaciones" rows="3" placeholder="Indica qué te ha parecido"></textarea>
+                <label for="favorite-activity">Selecciona qué actividad te ha gustado más</label>
+                <select id="favorite-activity" name="actividad">
+                  <option value="">Selecciona tu actividad</option>
+                  <option>Excursiones</option>
+                  <option>Música</option>
+                  <option>Deportes</option>
+                  <option>Gastronomía</option>
+                  <option>Cultura</option>
+                </select>
+                <button type="submit">Enviar opinión</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>PLANIFY</span></a>
+        <p>Encuentra tu próximo plan en Barcelona.</p>
+        <a href="actividades.html">Ver actividades</a>
+      </footer>
+    </main>
+  </body>
+</html>
