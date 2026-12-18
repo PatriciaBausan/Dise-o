@@ -45,6 +45,7 @@ body {
     max-width: none;
     min-height: 100vh;
     margin: 0;
+    background-image: url("Imagenes/fondopagina.png");
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -206,9 +207,9 @@ body {
 
 .home-discover {
     position: relative;
-    min-height: 300px;
+    min-height: 220px;
 
-    padding: 0 25px 65px;
+    padding: 0 25px 35px;
 
     background-color: var(--soft);
 }
@@ -451,7 +452,8 @@ body {
     /* CATEGORÍAS */
 
     .home-discover {
-        padding: 0 22px 40px;
+        min-height: 180px;
+        padding: 0 22px 24px;
     }
 
     .home-event-grid {
