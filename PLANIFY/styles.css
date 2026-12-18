@@ -41,12 +41,10 @@ body {
 
 .home-page {
     position: relative;
-    width: 95%;
-    max-width: 1440px;
+    width: 100%;
+    max-width: none;
     min-height: 100vh;
-    margin: 0 auto;
-
-    background-image: url("Imagenes/fondopagina.png");
+    margin: 0;
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -414,7 +412,7 @@ body {
 
     .home-page {
         width: 100%;
-        background-size: 100% auto;
+        background-size: cover;
     }
 
     /* NAVBAR */
